@@ -391,3 +391,8 @@ body > footer p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* The full exhibition uses DOS Pilgi consistently across Korean and English text. */
+@font-face { font-family: "PilGi"; src: url("assets/DOSPilgi.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+html, body, body * { font-family: "PilGi", serif !important; }
+*, *::before, *::after { outline: none !important; border-color: transparent !important; }
