@@ -715,4 +715,12 @@ applyExhibitTheme('01');</script><style id="threaded-star-notes-style">
 #galaxy #themeNode .theme-summary{max-width:340px;margin-left:auto;margin-right:auto}
 @media(max-width:700px){#galaxy #themeNode{width:min(360px,76vw);min-height:205px;padding:28px 26px}#galaxy #themeNode strong{font-size:clamp(15px,3.6vw,19px)}#galaxy #themeNode .theme-summary{max-width:280px}}
 </style>
+
+<style id="visible-idea-star-halo">
+/* Draw the aura outside the clipped four-point star so its color glow stays visible. */
+.starpoint.idea-starpoint.explored,.reader-thought-dot.explored{filter:drop-shadow(0 0 7px hsl(var(--idea-hue,210) 95% 76% / .95)) drop-shadow(0 0 20px hsl(var(--idea-hue,210) 90% 68% / .8))!important}
+.starpoint.idea-starpoint.explored::after,.reader-thought-dot.explored::after{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:96px;height:96px;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;background:radial-gradient(circle,hsl(var(--idea-hue,210) 94% 74% / .62) 0%,hsl(var(--idea-hue,210) 90% 68% / .36) 30%,hsl(var(--idea-hue,210) 88% 64% / .15) 52%,transparent 74%);filter:blur(7px);opacity:.9;animation:idea-star-halo 3.2s ease-in-out infinite}
+@keyframes idea-star-halo{0%,100%{transform:translate(-50%,-50%) scale(.82);opacity:.65}50%{transform:translate(-50%,-50%) scale(1.15);opacity:1}}
+@media(prefers-reduced-motion:reduce){.starpoint.idea-starpoint.explored::after,.reader-thought-dot.explored::after{animation:none!important;opacity:.9}}
+</style>
 </body></html>
