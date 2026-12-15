@@ -12,4 +12,4 @@
 
 ## 폰트 크레딧
 
-웹폰트 **DOS Pilgi (도스필기)** by Damheo Lee. MIT License. 폰트 출처: https://github.com/hurss/fonts. 라이선스 전문은 [`assets/DOSPILGI-LICENSE.txt`](assets/DOSPILGI-LICENSE.txt)에 있습니다.
+웹폰트는 백록당의 **백자체**, **고재체**, **탄화목체**(Regular/Bold)를 사용합니다. 폰트 파일과 라이선스 전문은 [`assets/`](assets/) 폴더에 있으며, SIL Open Font License 1.1을 따릅니다.
