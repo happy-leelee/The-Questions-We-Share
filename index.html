@@ -651,4 +651,38 @@ applyExhibitTheme('01');</script><style id="threaded-star-notes-style">
 #exportNotes .download-page:hover,#exportNotes .download-page:focus-visible{color:#fff3c4;text-shadow:0 0 12px #f2dc8e88}
 #exportNotes .download-page:disabled{opacity:.45;cursor:default}
 @media(max-width:700px){#exportNotes .export-content{width:calc(100% - 32px);margin:72px auto 40px}#exportNotes #exportNoteCards{grid-template-columns:1fr;border-radius:47% 53% 50% 50%/46% 47% 53% 54%;padding:42px 32px}#exportNotes .export-note-card{grid-template-columns:1fr;gap:16px}#exportNotes .export-note-card p{font-size:15px}}
-</style></body></html>
+</style>
+<style id="reader-colored-idea-stars">
+/* Every idea marker is a four-point star; the reader hue identifies its source. */
+.starpoint.idea-starpoint .glow{
+  width:14px;height:14px;flex:0 0 14px;border-radius:0;
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%);
+  background:hsl(var(--idea-hue,210) 78% 82%);
+  box-shadow:0 0 8px 3px hsl(var(--idea-hue,210) 78% 76% / .48),0 0 23px 9px hsl(var(--idea-hue,210) 72% 65% / .24);
+  opacity:.9;transition:width .28s ease,height .28s ease,filter .28s ease,opacity .2s ease;
+}
+.starpoint.idea-starpoint:hover .glow,.starpoint.idea-starpoint:focus-visible .glow{opacity:1;filter:drop-shadow(0 0 7px hsl(var(--idea-hue,210) 90% 82% / .85))}
+.starpoint.idea-starpoint.explored .glow{
+  width:63px!important;height:63px!important;flex-basis:63px;
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%)!important;
+  border-radius:0!important;background:hsl(var(--idea-hue,210) 86% 86%)!important;
+  box-shadow:0 0 12px 5px hsl(var(--idea-hue,210) 82% 78% / .68),0 0 34px 14px hsl(var(--idea-hue,210) 76% 66% / .38)!important;
+  filter:drop-shadow(0 0 10px hsl(var(--idea-hue,210) 90% 78% / .8))!important;
+}
+.reader-thought-dot::before{
+  width:14px;height:14px;flex:0 0 14px;border-radius:0;
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%);
+  background:hsl(var(--idea-hue,210) 78% 82%)!important;
+  box-shadow:0 0 8px 3px hsl(var(--idea-hue,210) 78% 76% / .48),0 0 23px 9px hsl(var(--idea-hue,210) 72% 65% / .24)!important;
+  transition:width .28s ease,height .28s ease,filter .28s ease;
+}
+.reader-thought-dot:hover::before,.reader-thought-dot:focus-visible::before{filter:drop-shadow(0 0 7px hsl(var(--idea-hue,210) 90% 82% / .85))}
+.reader-thought-dot.explored::before{
+  width:63px!important;height:63px!important;flex-basis:63px;border-radius:0!important;
+  clip-path:polygon(50% 0%,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0% 50%,38% 38%)!important;
+  background:hsl(var(--idea-hue,210) 86% 86%)!important;
+  box-shadow:0 0 12px 5px hsl(var(--idea-hue,210) 82% 78% / .68),0 0 34px 14px hsl(var(--idea-hue,210) 76% 66% / .38)!important;
+  filter:drop-shadow(0 0 10px hsl(var(--idea-hue,210) 90% 78% / .8))!important;
+}
+</style>
+</body></html>
